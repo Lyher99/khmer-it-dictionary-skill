@@ -6,16 +6,34 @@
 
 ## Install · របៀបដំឡើង
 
-Download and unzip the release. Copy the entire `khmer-it-dictionary` folder into one location below. Start a new session.
+Run this in your project with Node.js installed. Choose your agent when prompted.
 
-ទាញយកឯកសារ ZIP រួចពន្លាវា។ ចម្លងថត `khmer-it-dictionary` ទាំងមូលទៅទីតាំងមួយខាងក្រោម រួចចាប់ផ្ដើមការសន្ទនាថ្មី។
+បើកស្ថានីយបញ្ជាក្នុងគម្រោងដែលបានដំឡើង Node.js រួចដំណើរការពាក្យបញ្ជានេះ និងជ្រើសរើសកម្មវិធីដែលអ្នកប្រើ។
 
-| Agent | This project | All projects |
+```sh
+npx skills add Lyher99/khmer-it-dictionary-skill --skill khmer-it-dictionary
+```
+
+For Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor together, use the [Skills CLI](https://github.com/vercel-labs/skills) in your project.
+
+```sh
+npx skills add Lyher99/khmer-it-dictionary-skill --skill khmer-it-dictionary -a codex claude-code gemini-cli github-copilot cursor --copy -y
+```
+
+### Manual installation · ដំឡើងដោយដៃ
+
+Download the [source ZIP](https://github.com/Lyher99/khmer-it-dictionary-skill/archive/refs/heads/main.zip). Extract it, rename the folder containing SKILL.md to `khmer-it-dictionary`, and place it under a directory below. Keep `references/` inside it. Start a new session.
+
+ពន្លាឯកសារ ZIP ប្ដូរឈ្មោះថតដែលមាន SKILL.md ទៅជា `khmer-it-dictionary` រួចចម្លងថតទាំងមូលទៅទីតាំងខាងក្រោម។ បន្ទាប់មកចាប់ផ្ដើមការសន្ទនាថ្មី។
+
+| Agent | Project directory | How to use |
 | --- | --- | --- |
-| Codex | `.agents/skills/` | `~/.agents/skills/` |
-| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills/` | `$khmer-it-dictionary` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `/khmer-it-dictionary` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.agents/skills/` or `.gemini/skills/` | Ask for a Khmer IT translation |
+| GitHub Copilot and Cursor | `.agents/skills/` via Skills CLI | Ask for a Khmer IT translation |
 
-Check that the copied folder contains SKILL.md and references/dictionary.tsv. Other agents can use the same folder if they support Agent Skills. See [installation paths](https://developers.openai.com/api/reference/cli).
+For Gemini CLI you can also run `gemini skills install https://github.com/Lyher99/khmer-it-dictionary-skill.git`. Use `/skills list` to check discovery. These instructions target agent clients with local skill support. In other chat interfaces, attach the TSV with your request if file upload is available.
 
 ## Try it · សាកល្បង
 
