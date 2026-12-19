@@ -1,3 +1,5 @@
+![Khmer IT Dictionary — English ↔ Khmer, with Angkor Wat rising from an open book](assets/banner.jpg)
+ 
 # Khmer IT Dictionary · វចនានុក្រមព័ត៌មានវិទ្យា
 
 **v1.0.0-beta** · 295 English–Khmer entries with short Khmer explanations. The glossary works offline with no extra downloads or scripts. Your agent may still need its usual model connection.
