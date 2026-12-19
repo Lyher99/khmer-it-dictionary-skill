@@ -2,9 +2,9 @@
  
 # Khmer IT Dictionary · វចនានុក្រមព័ត៌មានវិទ្យា
 
-**v1.0.0-beta** · 295 English–Khmer entries with short Khmer explanations. The glossary works offline with no extra downloads or scripts. Your agent may still need its usual model connection.
+**v1.0.0-beta.2** · 2,575 bilingual entries cover all 2,590 labels in the project’s English index. Search by English, Khmer or acronym. No extra downloads are needed after installation.
 
-ស្វែងរកពាក្យព័ត៌មានវិទ្យាជាភាសាខ្មែរ ឬអង់គ្លេស អានសេចក្ដីពន្យល់ខ្លីៗ និងពិនិត្យការបកប្រែផ្ទាំងកម្មវិធី។ វចនានុក្រមនេះមាន ២៩៥ ពាក្យ។
+វចនានុក្រមនេះមាន ២ ៥៧៥ ធាតុ។ អ្នកអាចស្វែងរកតាមពាក្យអង់គ្លេស ពាក្យខ្មែរ ឬអក្សរកាត់ ហើយស្នើឱ្យភ្នាក់ងារ AI ពន្យល់ជាភាសាខ្មែរ។
 
 ## Install · របៀបដំឡើង
 
@@ -48,7 +48,11 @@ For Gemini CLI you can also run `gemini skills install https://github.com/Lyher9
 
 ## Scope · វិសាលភាព
 
-This beta uses an independently written [glossary](references/dictionary.tsv). It is an editorial resource and has not received independent Khmer language review. It covers selected computing, mobile, interface and telecommunications terms.
+The [core glossary](references/dictionary.tsv) has 295 entries. The [extended glossary](references/extended.tsv) adds 2,280 terms with Khmer translations and English meanings. A total of 454 entries include a written Khmer explanation. For the other 2,121, your agent explains the English meaning in Khmer on request.
+
+The 2,590 source labels include variants such as “Slide Show” and “Slideshow”. Both resolve to one entry. Coverage is measured by case-insensitive label or alias matches. See the [coverage report](RELEASE.md).
+
+This vocabulary is a beta. It is an editorial resource and has not received independent Khmer language review. It covers selected computing, mobile, interface and telecommunications terms.
 
 នេះជាកំណែសាកល្បង។ ពាក្យនិងសេចក្ដីពន្យល់នៅទីនេះជាសំណើសម្រាប់ប្រើតាមបរិបទ។ សូមផ្តល់មតិកែលម្អដោយភ្ជាប់ឧទាហរណ៍។
 
