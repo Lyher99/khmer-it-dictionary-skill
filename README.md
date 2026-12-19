@@ -2,7 +2,7 @@
  
 # Khmer IT Dictionary · វចនានុក្រមព័ត៌មានវិទ្យា
 
-**v1.0.0-beta.2** · 2,575 bilingual entries cover all 2,590 labels in the project’s English index. Search by English, Khmer or acronym. No extra downloads are needed after installation.
+**v1.0.0-beta.3** · 2,575 bilingual entries cover all 2,590 labels in the project’s English index. Search by English, Khmer or acronym. No extra downloads are needed after installation.
 
 វចនានុក្រមនេះមាន ២ ៥៧៥ ធាតុ។ អ្នកអាចស្វែងរកតាមពាក្យអង់គ្លេស ពាក្យខ្មែរ ឬអក្សរកាត់ ហើយស្នើឱ្យភ្នាក់ងារ AI ពន្យល់ជាភាសាខ្មែរ។
 
@@ -48,7 +48,7 @@ For Gemini CLI you can also run `gemini skills install https://github.com/Lyher9
 
 ## Scope · វិសាលភាព
 
-The [core glossary](references/dictionary.tsv) has 295 entries. The [extended glossary](references/extended.tsv) adds 2,280 terms with Khmer translations and English meanings. A total of 454 entries include a written Khmer explanation. For the other 2,121, your agent explains the English meaning in Khmer on request.
+The [core glossary](references/dictionary.tsv) has 295 entries. The [extended glossary](references/extended.tsv) adds 2,280 terms with Khmer translations and English meanings. Every entry now contains a Khmer explanation. The 295 core entries and 159 extension entries are written drafts. The remaining 2,121 extension explanations are machine translation drafts and need Khmer proofreading.
 
 The 2,590 source labels include variants such as “Slide Show” and “Slideshow”. Both resolve to one entry. Coverage is measured by case-insensitive label or alias matches. See the [coverage report](RELEASE.md).
 

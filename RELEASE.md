@@ -1,4 +1,4 @@
-# v1.0.0-beta.2
+# v1.0.0-beta.3
 
 ## Coverage
 
@@ -13,6 +13,10 @@
 
 A label matches a full English field or a single pipe-separated alias after case folding. A spelling variant can share a row with another label. The reference index is private. Coverage measures that index only. It cannot establish that the original extraction found every term in the books or that every translation is correct.
 
-All rows have Khmer translations. The 295 core entries and 159 extended entries have written Khmer explanations. The remaining entries include English meanings for the agent to explain in Khmer. Machine-generated draft definitions and source scans are excluded.
+All rows have Khmer translations. The 295 core entries and 159 extended entries have written Khmer explanations. All 2,575 entries now have a Khmer explanation. Of these, 454 are written drafts. The other 2,121 are machine translation drafts. Every draft needs language review before it can be treated as verified.
 
 Try “Abort” in the context of a software operation, “Key (Typing)” versus “Key (Encryption)”, or the reverse lookup “រង្វិលជុំ”.
+
+## beta.3
+
+Filled the 2,121 previously blank Khmer explanations using the local English-to-Khmer translation run. Added a status field so users and agents can identify machine drafts.
